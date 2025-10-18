@@ -1,0 +1,34 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Base de datos local
+db.sqlite3
+
+# Archivos de Django / Python
+*.pyc
+_pycache_/
+*.pyo
+*.pyd
+
+# Migraciones compiladas (no borrar las migraciones reales)
+*.sqlite3
+*.log
+local_settings.py
+.env
+
+# Archivos de editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos estáticos / medios que normalmente no quieres subir
+media/
+staticfiles/
+
+# Otros
+*.egg-info/
+dist/
+build/
